@@ -1,0 +1,3 @@
+USUARIO=prueba1
+PASS=1234
+DIAS=30
